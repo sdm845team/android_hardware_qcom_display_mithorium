@@ -53,6 +53,8 @@ ifneq ($(TARGET_IS_HEADLESS), true)
                                  $(LOCAL_HW_INTF_PATH_2)/hw_color_manager_drm.cpp
 endif
 
+LOCAL_HEADER_LIBRARIES += generated_kernel_headers
+
 include $(BUILD_SHARED_LIBRARY)
 
 ifeq ($(BUILD_BROKEN_USES_BUILD_COPY_HEADERS),true)
